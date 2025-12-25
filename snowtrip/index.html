@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>SnowTrip Streams</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>❄️ SnowTrip Streams</h1>
+
+  <div class="controls">
+    <select id="platform">
+      <option value="twitch">Twitch</option>
+      <option value="youtube">YouTube</option>
+      <option value="kick">Kick</option>
+    </select>
+
+    <input id="streamInput" placeholder="Canal ou ID da live">
+    <button onclick="addStream()">Adicionar</button>
+
+    <select id="layout" onchange="changeLayout()">
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="4" selected>4</option>
+      <option value="6">6</option>
+      <option value="8">8</option>
+    </select>
+
+    <button onclick="muteAll()">🔇 Mudo geral</button>
+  </div>
+</header>
+
+<main id="grid" class="grid grid-4"></main>
+
+<footer>
+  <p>
+    Este site não hospeda transmissões. Todo o conteúdo pertence às respectivas
+    plataformas e criadores.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
